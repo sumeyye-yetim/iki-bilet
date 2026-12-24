@@ -4,9 +4,6 @@ An Android app that helps two people agree on a movie. Each person swipes throug
 
 > 🚧 **Work in progress.** The setup screen is done; swiping, matching and the watchlist are in progress.
 
-<p align="center">
-  <img src="docs/screenshots/setup.png" width="280" alt="Setup screen">
-</p>
 
 ## How it works
 
